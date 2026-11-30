@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Forge privacy policy</title>
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; max-width: 760px; margin: 0 auto; padding: 24px 16px 64px; line-height: 1.6; color: #2a2520; background: #f6f3ee; }
+  h1 { font-size: 1.8rem; margin-bottom: 0.2rem; }
+  h2 { font-size: 1.2rem; margin-top: 2rem; }
+  .updated { color: #6b6158; margin-top: 0; }
+  a { color: #8b5a2b; }
+  ul { padding-left: 1.2rem; }
+  @media (prefers-color-scheme: dark) { body { background: #1c1915; color: #ece6dd; } .updated { color: #a99f93; } a { color: #d9a66b; } }
+</style>
+</head>
+<body>
+<h1>Forge privacy policy</h1>
+<p class="updated">Last updated: 30 November 2026</p>
+
+<p>Forge is an Android app for planning and logging workouts, tracking food and body weight, and setting calorie targets. It's made by Abdirahman, an individual developer in Kenya who publishes as Manka Dev. This policy explains what Forge collects, where it goes and what you can do about it. If anything here is unclear, email <a href="mailto:mankasuppo@gmail.com">mankasuppo@gmail.com</a>.</p>
+
+<h2>In short</h2>
+<p>Almost everything you log stays on your phone. There is no Forge server holding your workouts, meals or weigh-ins. Data leaves your phone only for the features described below: your account, food search, ads in the free version, Premium payments and the AI coach. Forge doesn't sell your data.</p>
+
+<h2>What stays on your phone</h2>
+<p>Your workouts, weekly plan and sets, meals, recipes, water, weight and body measurements, progress photos, cardio sessions, injury and recovery periods, calorie check-ins, settings and your AI coach conversation are stored in Forge's private storage on your phone. Other apps can't read it. If you make a backup in Settings, the backup file goes wherever you choose to save it, such as Google Drive or your Downloads folder.</p>
+
+<h2>Your account</h2>
+<p>You can use Forge without an account. If you create one, sign-in is handled by Firebase Authentication, a Google service. With email sign-in, Firebase stores your email address and a protected form of your password. With Google sign-in, it receives your name, email address and Google account ID. Your account is used to sign you in and to link Forge Premium and the AI coach to you. Your logged data is not uploaded to your account.</p>
+
+<h2>Health Connect</h2>
+<p>If you give permission, Forge reads your daily steps and sleep from Health Connect. If you turn them on separately, it also reads exercise sessions and weigh-ins that other apps (for example Samsung Health or a smart scale) recorded, and asks you before adding any of them. Forge writes the weight, water and workouts you log to Health Connect so your other apps can see them.</p>
+<p>Forge uses Health Connect data only to show it to you and to calculate things inside the app, such as activity calories, step-based targets and recovery context. It isn't used for advertising, isn't sold and isn't shared with anyone, except that the AI coach summary (if you use the coach) includes your average daily steps and sleep, as described below. Forge's use of information received from Health Connect follows the Health Connect Permissions policy, including its Limited Use requirements.</p>
+
+<h2>Food search</h2>
+<p>When you search for a food or scan a barcode, the search words or barcode number are sent to USDA FoodData Central and Open Food Facts to find nutrition information. Nothing that identifies you is sent with them. Barcodes are read on your phone by Google's ML Kit; the camera image isn't uploaded.</p>
+
+<h2>Ads in the free version</h2>
+<p>The free version shows a banner ad from Google AdMob. AdMob may collect your device's advertising ID, IP address and information about how ads are shown and tapped, to serve and measure ads, which may be personalised. Google explains how it uses this data at <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>. You can reset or delete your advertising ID in your phone's settings under Google, then Ads. Forge Premium removes ads.</p>
+<p>If you're in the European Economic Area, the United Kingdom or Switzerland, Forge shows Google's consent form before any ads load and uses your answer to decide what ads may use your data. You can change your answer at any time in Forge's Settings under Ad privacy choices.</p>
+
+<h2>Forge Premium payments</h2>
+<p>Subscriptions are bought and paid through Google Play. Forge never sees your card, M-Pesa or other payment details. When you subscribe, Forge's server receives a purchase token from Google Play and asks Google whether the subscription is active. The server keeps your subscription status, the plan, its end date, the purchase token and a link to your Forge account, so Premium works on your account and can't be shared with other accounts.</p>
+
+<h2>The AI coach (Premium)</h2>
+<p>The coach only runs when you ask it something or request a weekly review, and only after you agree on the coach screen. Each time, Forge sends:</p>
+<ul>
+  <li>a summary built on your phone: your goal and calorie targets, your last few weighed check-ins, average calories and protein over the past week, nutrients Forge flagged, sets per muscle group, cardio minutes and plan, average steps and sleep, your step goal, sex, age and height, and any injury you've entered with its dates;</li>
+  <li>your message;</li>
+  <li>a short note (at most 60 words) the coach keeps about your preferences, such as when you train.</li>
+</ul>
+<p>Your name, email, individual meals and photos are not sent. The request goes to Forge's server (Google Cloud Functions in Belgium), which passes it to Google's Gemini API. Google processes it under the Gemini API terms for paid services, which state that prompts and responses are not used to improve Google's products (<a href="https://ai.google.dev/gemini-api/terms">ai.google.dev/gemini-api/terms</a>).</p>
+<p>The conversation is stored only on your phone. The server keeps a count of your messages and their estimated cost for the month, so daily and monthly limits work. Server logs record your account ID, the size of each request and any errors, not what you wrote. You can clear the conversation and the coach's note at any time with "Clear chat".</p>
+
+<h2>Permissions Forge asks for</h2>
+<ul>
+  <li>Camera: to scan barcodes and take progress photos. Photos stay on your phone.</li>
+  <li>Notifications: water, meal, cardio and check-in reminders. You can turn each off in Settings.</li>
+  <li>Health Connect: the reads and writes described above, each with its own permission.</li>
+  <li>Internet: for the features above.</li>
+</ul>
+
+<h2>Who else handles your data</h2>
+<p>Forge doesn't sell or rent personal data. The services that handle data for the features above are Google (Firebase Authentication, Cloud Functions, Firestore, the Gemini API, AdMob and Google Play), USDA FoodData Central and Open Food Facts. Forge may also disclose information if the law requires it.</p>
+<p>Google's servers may be outside Kenya, including in the European Union and the United States. Google applies its own safeguards to that data.</p>
+
+<h2>How long data is kept</h2>
+<ul>
+  <li>Data on your phone stays until you delete it, erase it in the app or uninstall Forge.</li>
+  <li>Your account stays until you delete it.</li>
+  <li>Subscription records and AI usage counts on the server are deleted automatically when your account is deleted.</li>
+  <li>Server logs are kept by Google Cloud for up to 30 days.</li>
+  <li>Records Forge wrote to Health Connect stay in Health Connect until you remove them there.</li>
+</ul>
+
+<h2>Deleting your account and data</h2>
+<p>In Forge, open the Account screen and tap Delete account. You can also choose to erase everything Forge stored on your phone at the same time. Deleting your account removes it from Firebase and removes its subscription and AI usage records from the server.</p>
+<p>If you no longer have the app, email <a href="mailto:mankasuppo@gmail.com">mankasuppo@gmail.com</a> from the address on your account with the subject "Delete my Forge account". It will be deleted within 30 days.</p>
+<p>Deleting your account doesn't cancel a Premium subscription. Cancel it in Google Play under Payments and subscriptions.</p>
+
+<h2>Your rights</h2>
+<p>Under Kenya's Data Protection Act, 2019, you can ask what personal data Forge holds about you, ask for it to be corrected or deleted, and object to its use. Most of your data is already in your hands on your phone, and Settings lets you export it as a backup file. To use any of these rights, email <a href="mailto:mankasuppo@gmail.com">mankasuppo@gmail.com</a>. If you're not satisfied with the answer, you can complain to the Office of the Data Protection Commissioner (<a href="https://www.odpc.go.ke">odpc.go.ke</a>).</p>
+
+<h2>Children</h2>
+<p>Forge is meant for people aged 18 and over and isn't directed at children. If you believe a child has created an account, email us and it will be deleted.</p>
+
+<h2>Security</h2>
+<p>Data on your phone is kept in storage only Forge can read. Connections to the services above are encrypted. The server's records can't be read or changed from the app; only Forge's server functions can reach them. No system is perfectly secure, so keep your phone locked and your sign-in details private.</p>
+
+<h2>Changes to this policy</h2>
+<p>If this policy changes, the new version will be posted here with a new date. Significant changes will also be mentioned in the app.</p>
+
+<h2>Contact</h2>
+<p>Abdirahman (Manka Dev), Kenya<br>
+<a href="mailto:mankasuppo@gmail.com">mankasuppo@gmail.com</a></p>
+</body>
+</html>
